@@ -1,0 +1,9 @@
+probe,folds_in_top20,mean_shap_across_folds,stability_score,stability_class,gene_symbol,gene_name,entrez_id
+201186_at,5,0.010852965626698,1.0,Highly Stable,LRPAP1,low density lipoprotein receptor-related protein associated protein 1,4043
+201023_at,5,0.0084891591293445,1.0,Highly Stable,TAF7,"TAF7 RNA polymerase II, TATA box binding protein (TBP)-associated factor, 55kDa",6879
+208894_at,5,0.0158545688250559,1.0,Highly Stable,HLA-DRA,"major histocompatibility complex, class II, DR alpha",3122
+213637_at,4,0.0081250231175965,0.8,Stable,DDX52,DEAD (Asp-Glu-Ala-Asp) box polypeptide 52,11056
+207174_at,4,0.0097360953928178,0.8,Stable,GPC5,glypican 5,2262
+208306_x_at,4,0.0084779953736372,0.8,Stable,HLA-DRB1 /// HLA-DRB1,"Homo sapiens major histocompatibility complex, class II, DR beta 1 (HLA-DRB1), transcript variant 2, mRNA. /// major histocompatibility complex, class II, DR beta 1",3123
+206480_at,4,0.0099224466706328,0.8,Stable,LTC4S,leukotriene C4 synthase,4056
+210982_s_at,4,0.0113600457336865,0.8,Stable,HLA-DRA,"major histocompatibility complex, class II, DR alpha",3122

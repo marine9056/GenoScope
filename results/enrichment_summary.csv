@@ -1,0 +1,6 @@
+database,total_pathways,significant_pathways,top_pathway,top_adj_p
+KEGG Pathways,27,27,Asthma,0.0006346953979859694
+GO Biological Process,164,124,"Positive Regulation Of CD4-positive, CD25-positive, Alpha-Beta Regulatory T Cell Differentiation (GO:0032831)",9.032688103478631e-05
+Reactome,67,36,Translocation Of ZAP-70 To Immunological Synapse R-HSA-202430,0.0004908900673844826
+WikiPathways,25,21,Pathogenesis Of SARS CoV 2 Mediated By Nsp9 Nsp10 Complex WP4884,0.0002832391597417546
+MSigDB Hallmarks,5,0,Angiogenesis,0.06266958308734497

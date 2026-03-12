@@ -1,0 +1,8 @@
+gene,node_type,degree,degree_centrality,betweenness,stability_score,stability_class,neighbors
+LRPAP1,core,0,0.0,0.0,1.0,Highly Stable,
+TAF7,core,0,0.0,0.0,1.0,Highly Stable,
+HLA-DRA,core,11,0.6875,0.125,0.8,Stable,"HLA-DOA, HLA-F, CILP, HLA-DRB1, TPBG, HLA-DMA, MLANA, BTNL2, HLA-DOB, HLA-DPB1"
+DDX52,core,0,0.0,0.0,0.8,Stable,
+GPC5,core,0,0.0,0.0,0.8,Stable,
+HLA-DRB1,core,11,0.6875,0.125,0.8,Stable,"HLA-DOA, HLA-F, CILP, BTNL2, TPBG, MLANA, HLA-DPB1, HLA-DOB, HLA-DMB, HLA-DMA"
+LTC4S,core,0,0.0,0.0,0.8,Stable,

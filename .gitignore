@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pkl
+*.gz
+.DS_Store
+data/GPL96_annotation.txt

@@ -1,0 +1,4 @@
+model,mean_accuracy,std_accuracy
+Logistic Regression,0.886,0.065
+Random Forest,0.835,0.076
+SVM,0.886,0.065
